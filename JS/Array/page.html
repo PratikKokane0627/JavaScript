@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+
+<body>
+
+    <script>
+
+        // const arr = [];  empty array
+        // 1st way to create array
+        //1] array literal
+
+        const student = ['a', 'b', 'c', 'd']
+        // document.write(student);
+        //  document.write(student[1]); //b
+
+
+        // 2] using new keyword , 2nd way to create array
+
+        const arr = new Array(1, 2, 3, 4, 5, 6);
+        // document.write(arr);
+
+        // 3] Using Array.from() (ES6) => Creates an array from iterables (string, set, map, etc.).
+        let strArr = Array.from("hello");
+        document.write(strArr +"<br>"); //
+
+        // 4] Using Array.of() (ES6) => Creates an array from arguments.
+        let arr2 = Array.of(10, 20, 30);
+        document.write(arr2 +"<br>"); // [10, 20, 30]
+
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // Sorting string
+        let strr = "dcba";
+        let sortedStr = strr.split('-').sort().join('');
+        document.write(sortedStr + "<br>"); // "abcd"
+        /* 
+                split('') → Converts string "dcba" into ['d','c','b','a']
+                sort()    → Sorts array elements to ['a','b','c','d']
+                join('')  → Converts array back to string "abcd"
+        */
+
+        // Sort the string "2143" in ascending order
+        let str1 = "2143";
+        let sortedStr1 = str1.split('').sort().join('');
+        document.write(sortedStr1 + "<br>"); // "1234"
+        /*
+                split('')   → Converts string "2143" into ['2','1','4','3']
+                sort()      → Sorts array elements to ['1','2','3','4']
+                join('')    → Converts array back to string "1234"
+        */
+
+
+        // Sort in descending order
+        let str3 = "2143";
+        let sortedStr3 = str3.split('').sort().reverse().join('');
+        document.write(sortedStr3 + "<br>"); // "4321"
+        /*
+                split('')   → Converts string "2143" into ['2','1','4','3']
+                sort()      → Sorts array elements to ['1','2','3','4']
+                reverse()   → Reverses array elements to ['4','3','2','1']
+                join('')    → Converts array back to string "4321"
+        */
+
+
+
+        //  Sort string digits as numbers (ascending)
+        let s = "2143";
+        let asc = s.split('').sort((a, b) => a - b).join('');
+        console.log(asc); // "1234"
+
+
+        // Sort string digits as numbers (descending)
+        let desc = s.split('').sort((a, b) => b - a).join('');
+        console.log(desc); // "4321"
+
+
+        // Reversing string
+        let str2 = "abcd";
+        let reversedStr = str2.split('').reverse().join('');
+        document.write(reversedStr + "<br>"); // "dcba"
+        /*
+                split('')   → Converts string "abcd" into ['a','b','c','d']
+                reverse()    → Reverses array elements to ['d','c','b','a']
+                join('')     → Converts array back to string "dcba"
+        */
+
+        // Reverse a String
+        let b = "2143";
+        let reversedString = b.split('').reverse().join('');
+        console.log(reversedString); // "3412"
+
+
+
+        // Reverse a Number (actual number)
+        let num = 2143;
+        let reversedNum = num.toString().split('').reverse().join('');
+        console.log(reversedNum); // "3412"
+        // or
+
+        let n = 2143;
+        let reversedNumber = Number(n.toString().split('').reverse().join(''));
+        console.log(reversedNumber); // 3412
+
+
+    </script>
+</body>
+
+</html>

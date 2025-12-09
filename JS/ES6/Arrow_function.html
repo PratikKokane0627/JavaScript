@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow function</title>
+</head>
+<body>
+    <script>
+        // Arrow function :
+        // Arrow functions are a shorter way to write functions in JavaScript.
+
+        // Example of a traditional function:
+        function add(a, b) {
+            return a + b;
+        }       
+        document.write(add(2, 3)); // Output: 5
+
+
+        //basic arrow function:
+        let x = (a,b)=> {
+            return a + b;
+        };
+        document.write("<br>" + x(5, 7)); // Output: 12
+
+
+        // Arrow function with implicit return:
+        let y = (a, b) => a + b;    
+        document.write("<br>" + y(10, 15)); // Output: 25
+
+
+        // Arrow function with single parameter:
+        let square = a => a * a;
+        document.write("<br>" + square(4)); // Output: 16
+
+        
+        // Arrow function with no parameters:
+        let greet = () => "Hello, World!";
+        document.write("<br>" + greet()); // Output: Hello, World!
+
+    </script>
+</body>
+</html>

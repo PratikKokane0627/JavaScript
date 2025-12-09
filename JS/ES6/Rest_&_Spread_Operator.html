@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rest & spread</title>
+</head>
+
+<body>
+    <script>
+        // Spead Operator :
+        // The spread operator is used to expand (or spread) the elements of an array, object,
+        //spread operator is used to copy array or object
+
+        // Spread = scatter / expand
+
+
+        // A. Copying Arrays:
+
+        const a = [1, 2, 3];
+        const b = [...a];  // using spread operator to copy array a to b
+
+        document.write("copy of array: " + b);  // [1, 2, 3] shallow copy of a
+        document.write("<br>");
+
+        // B . merging Arrays:
+        const x = [1, 2, 3];
+        const y = [4, 5, 6];
+        const mergedArray = [...x, ...y];
+        document.write("merg two arrays: " + mergedArray); // [1, 2, 3, 4, 5, 6]
+        document.write("<br>");
+
+        // C. Adding Values into an Array
+
+        let arr1 = [1, 2, 3];
+        let arr2 = [...arr1, 4, 5, 6]; // Copying arr1 and adding more elements
+        document.write("Spread Operator - Array:", arr2); // Output: [1,   2, 3, 4, 5, 6]
+        document.write("<br>");
+
+        // i . Copying Objects:
+
+        const user = { name: "Ali", age: 25 };
+        const copy = { ...user };
+
+        console.log(copy);
+        // { name: "Ali", age: 25 }
+        document.write("<br>copy of object: " + JSON.stringify(copy)); // {"name":"Ali","age":25}
+        document.write("<br>");
+
+        // ii . Merging Objects:
+        const objA = { a: 1, b: 2 };
+        const objB = { c: 3, d: 4 };
+        const mergedObject = { ...objA, ...objB };
+        document.write("merg two objects: " + JSON.stringify(mergedObject)); // {"a":1,"b":2,"c":3,"d":4}
+        document.write("<br>");
+
+        // iii . Adding Properties to an Object
+
+        let obj1 = { a: 1, b: 2 };
+        let obj2 = { ...obj1, c: 3 }; // Copying obj1 and adding more properties
+        document.write("<br>Spread Operator - Object:", JSON.stringify(obj2)); // Output: {"a":1,"b":2,"c":3}
+        document.write("<br><br>");
+
+        // Rest Operator :
+        // The rest operator is used to collect multiple elements into a single array or object,
+        //rest operator is used to merge multiple values into single array or object
+
+        //Rest = gather / collect 
+
+        // A. Collecting Function Arguments into an Array:
+        function showNumbers(...nums) {
+            document.write(nums);
+        }
+
+        showNumbers(1, 2, 3, 4);
+
+        document.write("<br>");
+
+        function demo(a, b, ...others) {
+            document.write("a:", a +"<br>");
+          document.write("b:", b+"<br>");
+            document.write("others:", others+"<br>");
+        }
+
+        demo(1, 2, 3, 4, 5);
+   document.write("<br>");
+        // B. Destructuring with Rest in Arrays:
+        const [first, ...others] = [10, 20, 30, 40];
+
+        document.write(first);   // 10
+        document.write("<br>");
+        document.write(others);  // [20, 30, 40]
+
+        // C. Destructuring with Rest in Objects:
+        const { a: firstProp, ...restProps } = { a: 1, b: 2, c: 3 };
+        document.write("<br>" + firstProp);   // 1
+        document.write("<br>" + JSON.stringify(restProps));  // {"b":2,"c":3}
+
+
+    </script>
+</body>
+
+</html>

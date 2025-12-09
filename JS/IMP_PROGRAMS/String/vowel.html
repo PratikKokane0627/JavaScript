@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         // 13. Count vowels in string
+
+         let str = "Hello World";
+         let count=0;
+         const vowels = "aeiouAEIOU";
+
+         //method
+
+         for (const char of str) {
+            if(vowels.includes(char)){
+                count++;
+            }
+         }
+
+         document.write(`Number of vowels in "${str}" is: ${count}` + "<br>");
+
+         // without method
+
+         let str2 = "Programming";
+         let vowelCount = 0;
+
+         for(let i=0; i<str2.length; i++){
+            const ch= str2[i].toLowerCase();
+
+            if(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u'){
+                vowelCount++;
+            }
+         }
+            document.write(`Number of vowels in "${str2}" is: ${vowelCount}` + "<br>");
+ 
+        
+    </script>
+</body>
+</html>

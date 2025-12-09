@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Math Functions</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    h1 { color: #2c3e50; }
+    .example { margin-bottom: 15px; }
+    .code { background: #ecf0f1; padding: 5px; display: inline-block; }
+  </style>
+</head>
+<body>
+  <h1>JavaScript Math Functions Examples</h1>
+
+  <div class="example">
+    <h3>1. Math.abs()</h3>
+    <p>Absolute value of -5: <span id="abs"></span></p>
+  </div>
+
+  <div class="example">
+    <h3>2. Math.round()</h3>
+    <p>Round 4.4: <span id="round1"></span></p>
+    <p>Round 4.6: <span id="round2"></span></p>
+  </div>
+
+  <div class="example">
+    <h3>3. Math.floor()</h3>
+    <p>Floor 4.9: <span id="floor"></span></p>
+  </div>
+
+  <div class="example">
+    <h3>4. Math.ceil()</h3>
+    <p>Ceil 4.1: <span id="ceil"></span></p>
+  </div>
+
+  <div class="example">
+    <h3>5. Math.max() and Math.min()</h3>
+    <p>Max of 10, 20, 5: <span id="max"></span></p>
+    <p>Min of 10, 20, 5: <span id="min"></span></p>
+  </div>
+
+  <div class="example">
+    <h3>6. Math.pow()</h3>
+    <p>2 to the power 3: <span id="pow"></span></p>
+  </div>
+
+  <div class="example">
+    <h3>7. Math.sqrt()</h3>
+    <p>Square root of 16: <span id="sqrt"></span></p>
+  </div>
+
+  <div class="example">
+    <h3>8. Math.random()</h3>
+    <p>Random number (0-1): <span id="random"></span></p>
+    <p>Random integer (1-10): <span id="randInt"></span></p>
+  </div>
+
+  <script>
+    // 1. Math.abs()
+    document.getElementById('abs').textContent = Math.abs(-5);
+
+    // 2. Math.round()
+    document.getElementById('round1').textContent = Math.round(4.4);
+    document.getElementById('round2').textContent = Math.round(4.6);
+
+    // 3. Math.floor()
+    document.getElementById('floor').textContent = Math.floor(4.9);
+
+    // 4. Math.ceil()
+    document.getElementById('ceil').textContent = Math.ceil(4.1);
+
+    // 5. Math.max() and Math.min()
+    document.getElementById('max').textContent = Math.max(10, 20, 5);
+    document.getElementById('min').textContent = Math.min(10, 20, 5);
+
+    // 6. Math.pow()
+    document.getElementById('pow').textContent = Math.pow(2, 3);
+
+    // 7. Math.sqrt()
+    document.getElementById('sqrt').textContent = Math.sqrt(16);
+
+    // 8. Math.random()
+    document.getElementById('random').textContent = Math.random();
+    // Random integer between 1 and 10
+    let min = 1, max = 10;
+    document.getElementById('randInt').textContent =
+      Math.floor(Math.random() * (max - min + 1)) + min;
+  </script>
+</body>
+</html>

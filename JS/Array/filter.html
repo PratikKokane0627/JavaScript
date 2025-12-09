@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>filter</title>
+</head>
+
+<body>
+
+    <script>
+
+        //  filter() : filter() creates a new array containing only elements that pass a condition (return true).
+
+        /* filter() function
+      1. filter() function can be used only on linear array collection
+      2. filter() function is used to check condition criteria and return only matching elements from array
+      3. filer() function not supports modify value or  format of array collection. their will be no effect even if you try.
+      4. filter() function returns copy of array collection.
+      5. by default return value of filter() function is true. 
+      6. filter() function considers 0 as false and other than zero (any value) as true
+  */
+
+        /*
+        To keep only the elements that match a condition.
+         Syntax
+                array.filter(function(element, index, array) {
+                            return condition;
+                    });
+         
+        */
+
+        const numbers = [10, 5, 40, 3, 21];
+
+        const filtered = numbers.filter((num) => {
+            return num > 10;
+        });
+        document.write("Filtered array (elements greater than 10): " + filtered + "<br>");
+
+        //usecase-2 : filter even numbers from array
+        let even = numbers.filter(
+            (item) => {
+                if (item % 2 == 0) {
+                    return item
+                }
+            }
+        )
+        document.write("usecase-2 : even numbers from array : " + even + "<br>");
+
+
+
+        //  Q1. Filter numbers greater than 50.
+
+           //         Input: [10, 55, 80, 30]
+           //         Output: [55, 80]
+
+           let arr = [10, 55, 80, 30];
+
+           let greater = arr.filter(
+            (e)=>{
+                return e > 50;
+            }
+           );
+            document.write(" numbers greater than 50 :" + greater + "<br>");
+
+
+           // ✅ Q2.Get students who scored above 40.
+
+                  const marks = [35, 80, 50, 25, 90];
+                  let scored = marks.filter(
+                    (e)=> e > 40
+                  );
+                  document.write(" students who scored above 40:" + scored + "<br>");
+
+
+           //         Output: [80, 50, 90]
+
+           // ✅ Q3.Filter even numbers.
+
+                      let Input= [1, 2, 3, 4, 5, 6]
+                        let evenNo= Input.filter(
+                            (e)=> e % 2 ==0
+                        );
+
+                        document.write(" Even numbers:" + evenNo + "<br>");
+
+           //         Output: [2, 4, 6]
+    </script>
+</body>
+
+</html>

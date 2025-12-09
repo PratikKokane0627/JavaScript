@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" id="inputBox" placeholder="Type something...">
+    <p>Live Text: <span id="display"></span></p>
+
+    <script>
+        const inputBox = document.getElementById("inputBox");
+        const display = document.getElementById("display");
+
+        inputBox.addEventListener("input", () => {
+            display.textContent = inputBox.value;
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getelementbytagname</title>
+</head>
+<body>
+   
+    <h1 name="heading">Hi</h1>
+    <h2 name="heading">welcome</h2>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cupiditate iusto repellendus ducimus ratione autem dolore. Dolorem blanditiis quibusdam magnam dolor cupiditate molestiae reiciendis, saepe magni ab est ipsa deleniti sapiente?</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum animi ipsam quibusdam cum unde debitis consequatur modi ex minima eos eveniet eligendi saepe est in officiis, commodi, sunt explicabo veniam?</p>
+
+    <button type="button" onclick="display()">Submit</button>
+
+    <script>
+        function display(){
+        let nm=document.getElementsByTagName("p"); // returns the total of p tag.
+        alert(nm.length);
+
+        
+        }
+    </script>
+</body>
+</html>

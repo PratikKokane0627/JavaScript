@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation (onkeyup + if else)</title>
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form>
+
+    <!-- First Name -->
+    <input type="text" id="fname" placeholder="First Name" onkeyup="validateFname()">
+    <span id="ferr" style="color:red"></span><br><br>
+
+    <!-- Last Name -->
+    <input type="text" id="lname" placeholder="Last Name" onkeyup="validateLname()">
+    <span id="lerr" style="color:red"></span><br><br>
+
+    <!-- Email -->
+    <input type="text" id="email" placeholder="Email" onkeyup="validateEmail()">
+    <span id="emailerr" style="color:red"></span><br><br>
+
+    <!-- Contact -->
+    <input type="text" id="contact" placeholder="Contact Number" onkeyup="validateContact()">
+    <span id="cerr" style="color:red"></span><br><br>
+
+    <!-- Password -->
+    <input type="password" id="pass" placeholder="Password" onkeyup="validatePass()">
+    <span id="perr" style="color:red"></span><br><br>
+
+    <!-- Confirm Password -->
+    <input type="password" id="conpass" placeholder="Confirm Password" onkeyup="validateConPass()">
+    <span id="cperr" style="color:red"></span><br><br>
+
+    <!-- Address -->
+    <textarea id="address" placeholder="Address" onkeyup="validateAddress()"></textarea>
+    <span id="aerr" style="color:red"></span><br><br>
+
+    <!-- Passout Year -->
+    <input type="text" id="year" placeholder="Passout Year (2022-2025)" onkeyup="validateYear()">
+    <span id="yerr" style="color:red"></span><br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Submit">
+
+</form>
+
+
+<script>
+// First Name
+function validateFname() {
+    let fname = document.getElementById("fname").value;
+    let reg = /^[A-Za-z]{3,7}$/;
+    if (reg.test(fname)) {
+        document.getElementById("ferr").innerText = "";
+    } else {
+        document.getElementById("ferr").innerText = "First name must be 3–7 letters";
+    }
+}
+
+// Last Name
+function validateLname() {
+    let lname = document.getElementById("lname").value;
+    let reg = /^[A-Za-z]{3,7}$/;
+    if (reg.test(lname)) {
+        document.getElementById("lerr").innerText = "";
+    } else {
+        document.getElementById("lerr").innerText = "Last name must be 3–7 letters";
+    }
+}
+
+// Email
+function validateEmail() {
+    let email = document.getElementById("email").value;
+    let reg = /^[\w.-]+@[a-zA-Z\d.-]+\.[a-zA-Z]{2,}$/;
+    if (reg.test(email)) {
+        document.getElementById("emailerr").innerText = "";
+    } else {
+        document.getElementById("emailerr").innerText = "Invalid email format";
+    }
+}
+
+// Contact
+function validateContact() {
+    let contact = document.getElementById("contact").value;
+    let reg = /^[0-9]{10}$/;
+    if (reg.test(contact)) {
+        document.getElementById("cerr").innerText = "";
+    } else {
+        document.getElementById("cerr").innerText = "Enter 10-digit number";
+    }
+}
+
+// Password
+function validatePass() {
+    let pass = document.getElementById("pass").value;
+    let reg = /^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&]).{8,12}$/;
+    if (reg.test(pass)) {
+        document.getElementById("perr").innerText = "";
+    } else {
+        document.getElementById("perr").innerText = "Password: 8–12 chars, include letter, number, special char";
+    }
+}
+
+// Confirm Password
+function validateConPass() {
+    let pass = document.getElementById("pass").value;
+    let conpass = document.getElementById("conpass").value;
+    if (conpass === pass && conpass !== "") {
+        document.getElementById("cperr").innerText = "";
+    } else {
+        document.getElementById("cperr").innerText = "Passwords do not match";
+    }
+}
+
+// Address
+function validateAddress() {
+    let addr = document.getElementById("address").value;
+    if (addr.length > 0 && addr.length <= 100) {
+        document.getElementById("aerr").innerText = "";
+    } else {
+        document.getElementById("aerr").innerText = "Address must be under 100 chars";
+    }
+}
+
+// Year
+function validateYear() {
+    let year = document.getElementById("year").value;
+    let reg = /^(2022|2023|2024|2025)$/;
+    if (reg.test(year)) {
+        document.getElementById("yerr").innerText = "";
+    } else {
+        document.getElementById("yerr").innerText = "Year must be between 2022–2025";
+    }
+}
+</script>
+
+</body>
+</html>

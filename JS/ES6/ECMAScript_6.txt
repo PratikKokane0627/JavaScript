@@ -1,0 +1,10 @@
+let & const  - variable constant
+arrow function  - function
+template literals -  ` `
+default parameter - 
+rest & spread -
+destructuring -
+class -
+promises -
+async await -
+

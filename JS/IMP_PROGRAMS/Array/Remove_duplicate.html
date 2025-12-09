@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // 25. Remove duplicates
+        // Using Set to remove duplicates
+        let array = [1, 2, 2, 3, 4, 4, 5];
+        let uniqueArray = [...new Set(array)]
+        document.write("Array after removing duplicates: " + uniqueArray + "<br>");
+
+
+        // Using filter and indexOf
+        let array2 = [1, 2, 2, 3, 4, 4, 5];
+
+        let unique = array2.filter(
+            (value, index) => array2.indexOf(value) === index
+
+        );
+        document.write("Array after removing duplicates: " + unique + "<br>");
+
+
+       //  Using an Object(manual method)
+
+        const arr = [1, 2, 3, 3, 4, 4, 5];
+
+        const seen = {};
+        const uniquee = [];
+
+        for (let value of arr) {
+            if (!seen[value]) {
+                uniquee.push(value);
+                seen[value] = true;
+            }
+        }
+
+       document.write("Array after removing duplicates: " + uniquee + "<br>"); // [1, 2, 3, 4, 5]
+       
+    </script>
+</body>
+
+</html>

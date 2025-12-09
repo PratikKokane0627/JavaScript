@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div style="width: 100px; height: 100px; background-color: red;" id="item"></div><br>
+    <button onclick="display()">Change Color</button>
+
+    <script>
+        //   Change background color on button click
+
+        function display() {
+            const colors = ["red", "blue", "green", "yellow", "purple", "orange"];
+            const item = document.getElementById("item");
+            const currentColor = item.style.backgroundColor;
+            let newColor;
+            do {
+                newColor = colors[Math.floor(Math.random() * colors.length)];
+            } while (newColor === currentColor);
+            item.style.backgroundColor = newColor;
+        }
+
+       
+        
+
+
+        // 67. Display typed text live
+
+
+
+        // 68. Character count in input box
+
+    </script>
+</body>
+
+</html>

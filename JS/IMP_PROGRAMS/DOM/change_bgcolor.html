@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          .container {
+      display: flex;
+      flex-direction: column; /* stack div and button vertically */
+      justify-content: center; /* vertical centering */
+      align-items: center;    /* horizontal centering */
+      height: 100vh;          /* full viewport height */
+      gap: 20px;              /* space between div and button */
+    }
+
+    #item {
+      width: 200px;
+      height: 200px;
+      background-color: aqua;
+    }
+    </style>
+</head>
+
+<body bgcolor="red">
+    <button onclick="chnage()">Change color</button>
+
+    <div class="container">
+        <div style="width: 200px; height: 200px; background-color: aqua;" id="item"></div>
+
+        <button onclick="chnagecolor()">change div color</button>
+
+    </div>
+    <script>
+//          Change background color on button click
+
+        const colors = [
+            "#FF5733", // Red-Orange
+            "#33FF57", // Green
+            "#3357FF", // Blue
+            "#F1C40F", // Yellow
+            "#9B59B6", // Purple
+            "#E67E22", // Orange
+            "#1ABC9C", // Turquoise
+            "#FF33A8", // Pink
+            "#34495E", // Dark Blue
+            "#2ECC71"  // Light Green
+        ];
+
+
+
+        function chnage() {
+            const randomIndex = Math.floor(Math.random() * colors.length);
+            document.body.style.backgroundColor = colors[randomIndex];
+        }
+
+
+        function chnagecolor() {
+            const randomIndex = Math.floor(Math.random() * colors.length);
+            document.getElementById("item").style.backgroundColor = colors[randomIndex];
+        }
+        
+
+
+      
+
+
+       
+
+
+
+    </script>
+</body>
+
+</html>

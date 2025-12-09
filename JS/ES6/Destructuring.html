@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring</title>
+</head>
+
+<body>
+    <script>
+        //Destructuring in JavaScript (ES6)
+
+        //Destructuring means unpacking values from arrays or objects into variables in a clean, easy way.
+
+        //Array Destructuring:
+        const numbers = [10, 20, 30];
+
+        const [a, b, c] = numbers; // a = 10, b = 20, c = 30 are variables that hold the values from the array
+
+        document.write(a); // 10
+        document.write("<br>");
+        document.write(b); // 20
+        document.write("<br>");
+        document.write(c); // 30
+
+        document.write("<br>");
+
+        const rgb = [255, 200, 0];
+        const [red, green, blue] = rgb;
+        document.write(`Red: ${red}, Green: ${green}, Blue: ${blue}`); //Output: Red: 255, Green: 200, Blue: 0
+        document.write("<br>");
+
+        // Skip values:
+        const [first, , third] = numbers; // Skip the second value
+        document.write(`First: ${first}, Third: ${third}`); // Output: First: 10, Third: 30 
+        document.write("<br>");
+
+
+        // Rest with array destructuring;:
+        const [fs, ...rest] = [1, 2, 3, 4, 5]; // fs = 1, rest = [2, 3, 4, 5] variables that hold the values from the array  rest operator (...) is used to collect the remaining elements into an array
+         document.write(`First: ${fs}, & Rest: ${rest}`); // Output: First: 1, Rest: 2,3,4,5
+
+        document.write("<br>");
+
+
+
+        //Object Destructuring:
+        const person = {
+            name: 'Alice',
+            age: 25,
+            city: 'New York'
+        };  
+
+        const { name, age, city } = person; // name = 'Alice', age = 25, city = 'New York' are variables that hold the values from the object       
+        document.write(name); // Alice
+        document.write("<br>");
+        document.write(age); // 25
+        document.write("<br>");
+        document.write(city); // New York
+        document.write("<br>");
+
+        // Renaming variables:
+        const { name: personName, age: personAge } = person; // personName = 'Alice', personAge = 25
+        document.write(`Name: ${personName}, Age: ${personAge}`); // Output: Name: Alice, Age: 25
+        document.write("<br>"); 
+
+        // Rest with objects:
+        const { name: n, ...others } = person; // n = 'Alice', others = { age: 25, city: 'New York' } rest operator (...) is used to collect the remaining properties into an object
+        document.write(`Name: ${n}, Others: ${JSON.stringify(others)}`); // Output: Name: Alice, Others: {"age":25,"city":"New York"}
+   document.write("<br>");
+
+        // default values:
+        const { country = 'USA',...info } = person; // country = 'USA' (default value since country is not in person object)    
+     
+        document.write(`Country: ${country}`); // Output: Country: USA
+           document.write("<br>");
+
+            document.write(`remaning: ${JSON.stringify(info)}`); 
+           document.write("<br>");
+    </script>
+</body>
+
+</html>

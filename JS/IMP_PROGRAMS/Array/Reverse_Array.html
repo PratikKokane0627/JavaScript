@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         // 30. Reverse an array
+        let arr = [1, 2, 3, 4, 5];
+
+        // reverse()
+        let reversed = arr.reverse();
+        document.write("Reversed array: " + reversed + "<br>");
+
+        // for loop
+
+        let arr2 = [10,20,30,40,50];
+        let reversed2 = [];
+        for(let i = arr2.length - 1; i >=0; i--){
+            reversed2.push(arr2[i]);
+        }
+        document.write("Reversed array using for loop: " + reversed2 + "<br>");
+
+        // foreach with unshift()
+        let arr3 = [100,200,300,400,500];
+        let reversed3 = [];
+        arr3.forEach(
+            (item)=> reversed3.unshift(item)
+        )
+        document.write("Reversed array using foreach and unshift(): " + reversed3 + "<br>");
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 23. Sort array ascending
+
+        let arr = [12, 3, 23, 46, 13, 2, 6];
+
+        // ascending = arr.sort(
+        //     (a, b) => a - b
+        // )
+        // document.write('Sorted array in ascending order: ' + ascending + "<br>");
+
+
+        // Bubble Sort(Ascending) using destructuring swap
+
+        const arr2 = [5, 3, 8, 1, 2];
+
+    //     for (let i = 0; i < arr2.length; i++) {
+
+    //         for (let j = 0; j < arr2.length - i - 1; j++) {
+
+    //             if (arr2[j] > arr2[j + 1]) {
+    //                 // swap using destructuring
+    //                 [ arr2[j], arr2[j + 1] ] = [ arr2[j + 1], arr2[j] ];
+    //             }
+    //         }
+    //     }
+
+    //   document.write("Sorted array in ascending order: "+arr2); // [1, 2, 3, 5, 8]
+
+
+
+        // 24. Sort array descending
+       
+
+        let descending = arr.sort(
+            (a,b)=> b - a
+        )
+        document.write("<br>Sorted array in descending order: " + descending + "<br>");
+
+
+
+        
+        // Bubble Sort(descending) using destructuring swap
+
+        for(let i=0; i < arr2.length; i++){
+
+            for(let j=0; j < arr2.length - i -1; j++){
+
+                if(arr2[j] < arr2[j +1]){
+
+                    [ arr2[j],arr2[j+1]] = [arr2[j+1] , arr2[j] ];
+                }
+            }
+        }
+        document.write("<br> Sorted array in descending order: " + arr2 + "<br>");
+
+
+
+    </script>
+</body>
+
+</html>

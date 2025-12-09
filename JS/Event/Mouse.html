@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Event</title>
+</head>
+
+<body>
+    <button id="btn">Click me</button>
+    <div id="area" style="width: 200px; height: 200px; background-color: lightblue; margin-top: 20px;">Hover or move mouse here</div>
+
+    <script>
+        // click
+        document.getElementById("btn").addEventListener("click", () => {
+            alert("Button clicked!");
+        });
+
+        // dblclick
+        document.getElementById("btn").addEventListener("dblclick", () => {
+            alert("Button double-clicked!");
+        });
+
+        // mouseover
+        document.getElementById("btn").addEventListener("mouseover", () => {
+            alert("Mouse entered button");
+        });
+
+        // mouseout
+        document.getElementById("btn").addEventListener("mouseout", () => {
+           alert("Mouse left button");
+        });
+
+        // mousedown
+        document.getElementById("btn").addEventListener("mousedown", () => {
+            console.log("Mouse button pressed down on button");
+        });
+
+        // mouseup
+        document.getElementById("btn").addEventListener("mouseup", () => {
+            console.log("Mouse button released on button");
+        });
+
+        // mousemove
+        document.getElementById("area").addEventListener("mousemove", (event) => {
+            console.log(`Mouse moved at X: ${event.clientX}, Y: ${event.clientY}`);
+        });
+
+        // mouseenter
+        document.getElementById("area").addEventListener("mouseenter", () => {
+            console.log("Mouse entered the area");
+        });
+
+        // mouseleave
+        document.getElementById("area").addEventListener("mouseleave", () => {
+            console.log("Mouse left the area");
+        });
+
+        // contextmenu
+        document.getElementById("btn").addEventListener("contextmenu", (event) => {
+            event.preventDefault(); // Prevent default right-click menu
+            alert("Right-click detected on button");
+        });
+
+        // wheel
+        document.getElementById("area").addEventListener("wheel", (event) => {
+            console.log(`Wheel scrolled: deltaY = ${event.deltaY}`);
+        });
+    </script>
+
+</body>
+
+</html>

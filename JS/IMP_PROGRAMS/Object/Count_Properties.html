@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 44. Count properties of an object
+        const person = {
+            name: "John",
+            age: 25,
+            city: "New York",
+            
+        };
+
+
+        // Object>keys()
+        let count = Object.keys(person).length;
+        document.write("Total Peoperties : " + count + "<br>");
+
+        //Object.entries()
+        const count2 = Object.entries(person).length;
+        document.write("Total properties: ", count2 + "<br>");
+
+
+
+
+        let count3 = 0;
+        for (let key in person) {
+            if (person.hasOwnProperty(key)) { // ensures only own properties
+                count3++;
+            }
+        }
+       document.write("Total properties: ", count3);
+
+
+
+       
+
+        // 47. Create object using constructor function
+
+
+        // 48. CRUD operations on object
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // Wap to reverse number ex. 274 -> 472
+        let no = 274;
+        let rev = 0;
+
+        while (no > 0) {
+            let rem = no % 10;      // get last digit
+            rev = rev * 10 + rem;   // build reversed number
+            no = Math.floor(no / 10); // remove last digit
+        }
+
+        document.write("reverse numbers is :",rev+"<br>"); // output: 472
+
+
+         // empty string
+    let newString = "";
+
+    let str="hello"
+    let i = str.length-1
+    while(i >= 0){
+        newString += str[i];
+        i--;
+    }
+    document.write(newString);
+
+    </script>
+</body>
+
+</html>

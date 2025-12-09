@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map Method</title>
+</head>
+
+<body>
+    <script>
+        //map() : map() creates a new array by applying a function to each item of the original array.
+
+        //1. map() function can be used only on linear array collection
+        //2. map() function is used to modify array elements.
+        //3. map() function also used to change format of array collection
+        //4. map() function returns copy of array collection.
+        //5. by default return value of map() function is "undefined"
+
+        // syntax: 
+
+        /*
+             array.map(function(element, index, array) {
+                     return newValue;
+             });
+
+        element → current item
+
+        index → position
+
+        array → original array
+
+        Must return something
+        
+        */
+
+        let a = [2, 45, 33, 67, 4, 80];
+
+        a.map(function (item, index, array) {
+            document.write('index : ' + index + "=>" + ' element: ' + item + '  array: ' + array + "<br>");
+        })
+        //OR
+
+        //usecase-1     > increase each array value by 10
+        let b = [2, 45, 33, 67, 4, 80];
+        let z = b.map(
+            (element) => {
+                element = element + 10;
+                return element;
+            }
+        );
+        document.write("usecase-1 : increase each array value by 10 : " + z + "<br>");
+
+        //usecase-2     > show array values in given format [{index:0, value:10}, {index:1, value:14}, so on...]
+
+        let c = [10, 14, 20, 25, 30];
+        let y = c.map(
+            (element, index) => {
+                return { index: index, value: element };
+            }
+        );
+        document.write("usecase-2 : show array values in given format : " + JSON.stringify(y) + "<br>");
+
+
+        //usecase-3     > increase array value by 100 for all even integer numbers
+        let d = [11, 22, 33, 44, 55, 66];
+        let x = d.map(
+            (e) => {
+                if (e % 2 == 0) {
+                    e = e + 100;
+                    return e;
+                }
+            }
+        );
+
+        document.write("usecase-3 : increase array value by 100 for all even integer numbers : " + x + "<br>");
+
+
+
+        // example
+
+        let arr = [1, 2, 3, 4, 5];
+        // Q1. Convert an array of numbers into their squares.
+
+        let squares = arr.map(
+            (e) => {
+                return e * e;
+            }
+        )
+        document.write("squares of array : " + squares + "<br>");
+
+        //Q2. Extract only names from an array of objects.
+
+        const users = [
+            { name: "Asha", age: 22 },
+            { name: "Kiran", age: 25 },
+            { name: "Ravi", age: 20 }
+        ];
+
+        let extract = users.map(
+            (e, index) => {
+                return e.name;
+            }
+        );
+
+        document.write("extract name : " + JSON.stringify(extract) + "<br>");
+
+        // Q3. Convert an array of strings to uppercase.
+
+        // Input:
+        // ["apple", "banana", "cat"]
+        // Output:
+        // ["APPLE", "BANANA", "CAT"]  
+
+        let str=  ["apple", "banana", "cat"];
+
+        let uppercase = str.map(
+            (e)=>{
+                return e.toUpperCase();
+            }
+        );
+
+          document.write("convert into uppercase : " + JSON.stringify(uppercase) + "<br>");
+
+
+    </script>
+</body>
+
+</html>

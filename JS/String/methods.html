@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Methods</title>
+</head>
+
+<body>
+    <script>
+
+        let str = "Hello JavaScript Java";
+        document.write("Original string : " + str + "<br>"); //  Hello JavaScript
+
+        // 1] length
+        document.write("Length of string :" + str.length + "<br>"); // 16
+
+
+        // i] Accessing / Extracting :
+
+        // 2] charAt(index) -> Returns character at specified index
+        document.write("charAt() : " + str.charAt(0) + "<br>"); // H
+
+        // 3] charCodeAt(index) -> Returns UTF-16 code of character
+        document.write("charCodeAt() : " + str.charCodeAt(0) + "<br>"); // 72
+
+        // 4] includes() -> Checks if substring exists
+        document.write("includes() : " + str.includes("Java") + "<br>"); // true
+
+        // 5] startsWith() ->  Checks if string starts with substring
+        document.write("startsWith() : " + str.startsWith("He") + "<br>"); // true
+
+        // 6] endsWith() -> Checks if string ends with substring
+        document.write("endsWith() : " + str.endsWith("pt") + "<br>"); // true
+
+        // 7] indexOf() -> Returns first index of substring
+        document.write("indexOf() : " + str.indexOf("H") + "<br>"); // 0
+
+        // 8] slice() -> Extracts part of string
+        document.write("slice() : " + str.slice(0, 4) + "<br>"); // Hell
+
+        // 9] substr() -> Extracts part (length-based)
+        document.write("substr() : " + str.substr(1, 5) + "<br>"); // ello
+
+        // 10] substring() -> Extracts part (no negative index)
+        document.write("substring() : " + str.substring(0, 5) + "<br>");// Hello
+
+        // 11] concat() -> Join string
+        document.write("concat() : " + str.concat(" ", "Python") + "<br>"); // Hello JavaScript Python
+
+
+
+        // ii] Case Conversion :
+
+        // 12] toUpperCase() -> Converts to uppercase
+        document.write("toUpperCase() : " + str.toUpperCase() + "<br>"); //  HELLO JAVASCRIPT
+
+        // 13] toLowerCase() -> Converts to lowercase
+        document.write("toLowerCase() : " + str.toLowerCase() + "<br>"); // hello javascript
+
+
+        // iii] Trimming / Padding :
+
+        let str2 = " Hello World  ";
+        // 14] trim() -> Removes whitespace from both ends
+        document.write("trim() : " + str2.trim() + "<br>"); // Hello World
+
+        // 15]  trimStart() / trimLeft() -> Removes whitespace from start
+        document.write("trimStart() : " + str2.trimStart() + "<br>"); // Hello World
+
+        // 16] trimEnd() / trimRight() -> Removes whitespace from end
+        document.write("trimEnd() : " + str2.trimEnd() + "<br>"); // Hello World
+
+
+        // iv] Replacing / Matching :
+
+        // 17] replace(searchValue, newValue) -> Replaces first occurrence
+        document.write("replace() : " + str2.replace("Hello", "Hi") + "<br>"); //  Hi World
+
+        // 18] replaceAll(searchValue, newValue) -> Replaces all occurrences
+        document.write("replaceAll() : " + str2.replaceAll("l", "L") + "<br>"); // HeLLo WorLd
+
+        // 19] split(separator, limit) -> Splits string into array
+        document.write("split() : " + str.split(",") + "<br>");
+        document.write("split() : " + str.split(" ", " 2") + "<br>"); // Hello,JavaScript
+
+
+        // v] String Repetition / Inspection :
+
+        // 20] repeat(count) -> Repeats string count times 
+        let name = "Hi"
+        document.write("repeat() : " + name.repeat(10) + "<br>"); // HiHiHiHiHiHiHiHiHiHi
+
+        // 21] localeCompare() -> Compares strings (for sorting)
+        document.write("localCompare() : " + "hello".localeCompare("welcome") + "<br>"); //  -1
+        document.write("localCompare() : " + "hello".localeCompare("hello") + "<br>"); // 0
+
+        let a = "apple";
+        let b = "banana";
+
+        document.write(a.localeCompare(b) + "<br>"); // -1 (apple comes before banana)
+        document.write(b.localeCompare(a) + "<br>"); // 1  (banana comes after apple)
+        document.write(a.localeCompare("apple") + "<br>"); // 0 (strings are equal)
+
+
+
+        // Sorting string
+        let strr = "dcba";
+        let sortedStr = strr.split('').sort().join('');
+        document.write(sortedStr + "<br>"); // "abcd"
+        /* 
+                split('') → Converts string "dcba" into ['d','c','b','a']
+        
+                sort() → Sorts array alphabetically ['a','b','c','d']
+        
+                join('') → Converts array back to string "abcd"
+        */
+
+        // Reverse String
+        let strR = "Hello";
+        let reversedStr = strR.split('').reverse().join('');
+        document.write(reversedStr + "<br>"); // "olleH"
+
+        /*
+               split('') → "Hello" becomes ['H','e','l','l','o']
+
+               reverse() → Reverses array ['o','l','l','e','H']
+
+               join('') → Converts back to "olleH"
+        */
+
+
+        let strd = "abcd";
+        let descStr = strd.split('').sort().reverse().join('');
+        document.write(descStr + "<br>"); // "dcba"
+
+
+
+        // Reverse a string without using built-in reverse() for arrays.
+        let strrr = "Hello";
+        let reversed = "";
+
+        for (let i = strrr.length - 1; i >= 0; i--) {
+            reversed += strrr[i];
+        }
+
+        document.write(reversed); // "olleH"
+
+        
+    </script>
+</body>
+
+</html>

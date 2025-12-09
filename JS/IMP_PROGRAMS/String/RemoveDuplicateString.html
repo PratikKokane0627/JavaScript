@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 18. Remove duplicate characters from a string
+        let str = "programming";
+        let result = "";
+        for (let char of str) {
+            if (!result.includes(char)) {
+                result += char;
+            }
+        }
+        document.write(`String after removing duplicates: ${result}` + "<br>");
+
+        // Using Set to remove duplicates
+        let str2 = "javascript";
+        let uniqueChars = [...new Set(str2)].join("");
+        document.write(`String after removing duplicates using Set: ${uniqueChars}`);
+
+
+
+        const strr = "banana"; 
+        const uniqueStr = [...new Set(strr)].join('');
+        console.log(uniqueStr); // Output: "ban"
+        // How it works:
+
+        // new Set(str) → makes a set of unique characters: { 'b', 'a', 'n' }
+
+        // [...new Set(str)] → converts set to array: ['b', 'a', 'n']
+
+        // .join('') → joins array into string: "ban"
+    </script>
+</body>
+
+</html>

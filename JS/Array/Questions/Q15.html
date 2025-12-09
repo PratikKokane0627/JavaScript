@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //convert first letter of a string into upercase
+
+        let str = "hello world";
+
+        let capitalized = str.charAt(0).toUpperCase() + str.slice(1);
+
+        document.write(capitalized + "<br>");
+
+        // method 2
+
+        function capitalizeFirstLetter(str) {
+            return str.charAt(0).toUpperCase() + str.slice(1);
+        }
+
+        document.write(capitalizeFirstLetter("hello world")); // Hello world
+
+
+    </script>
+</body>
+
+</html>

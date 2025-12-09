@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>keyboard Event</title>
+</head>
+<body>
+    <h1>Keyboard Events Example</h1>
+    <p>Type in the input field below to see keydown, keyup, and keypress events in action.</p>
+    <input type="text" id="inputField" placeholder="Type here...">
+    <div id="eventDisplay" style="margin-top: 20px; border: 1px solid #ccc; padding: 10px; height: 200px; overflow-y: auto;"></div>
+
+    <script>
+        const input = document.getElementById('inputField');
+        const display = document.getElementById('eventDisplay');
+
+        input.addEventListener('keydown', (e) => {
+            display.innerHTML += `<p><strong>Keydown:</strong> key='${e.key}', code='${e.code}', which=${e.which}</p>`;
+        });
+
+        input.addEventListener('keyup', (e) => {
+            display.innerHTML += `<p><strong>Keyup:</strong> key='${e.key}', code='${e.code}', which=${e.which}</p>`;
+        });
+
+        input.addEventListener('keypress', (e) => {
+            display.innerHTML += `<p><strong>Keypress:</strong> key='${e.key}', code='${e.code}', which=${e.which}</p>`;
+        });
+    </script>
+</body>
+</html>

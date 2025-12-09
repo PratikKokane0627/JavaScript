@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+</head>
+
+<body>
+
+    <script>
+        /*
+        What is an Object in JavaScript?
+
+           - An object is a collection of key–value pairs.
+           - Each key is called a property, and its value can be anything—number, string, array, another object, or a function.
+        */
+
+        // ways to  create an object:
+
+        // 1. Using Object Literal Syntax
+        const person1 = {
+            name: "Alice",
+            age: 30,
+            city:"Sangli"
+        };
+        document.write(person1.name + "<br>"); // Output: Alice
+        document.write(person1.age + "<br>");  // Output: 30
+        document.write(person1.city + "<br>"); // Output: Sangli
+
+        // 2. Using the Object Constructor
+        const person2 = new Object();   
+        person2.name = "Bob";
+        person2.age = 25;
+        document.write(person2.name + "<br>"); // Output: Bob
+        document.write(person2.age + "<br>");  // Output: 25
+
+
+        // Accessing Properties:
+
+        //1. Dot Notation
+        document.write(person1.name + "<br>"); // Output: Alice
+        document.write(person2.age + "<br>");  // Output: 25
+
+        //2. Bracket Notation
+        document.write(person1["city"] + "<br>"); // Output: Sangli
+        document.write(person2["name"] + "<br>"); // Output: Bob
+
+
+        //Adding New Properties:
+        person1.country = "India";
+        document.write(person1.country + "<br>"); // Output: India
+
+        //modifying existing properties:
+        person2.age = 26;
+        document.write(person2.age + "<br>"); // Output: 26
+
+        //Deleting Properties:
+        delete person1.city;
+        document.write(person1.city + "<br>"); // Output: undefined
+
+
+        // for...in Loop to Iterate Over Properties: A for...in loop in JavaScript is a loop used to iterate over the keys (property names) of an object.
+
+
+        /*syntax: 
+        
+          for (let key in object) {
+                // code to run for each property
+            }
+
+                     */
+            for (let key in person1) {
+                document.write(key + ": " + person1[key] + "<br>");
+            }   
+
+
+            //methods in Object:
+            const person3 = {
+                firstName: "John",
+                lastName: "Doe",
+                
+            };
+
+            
+            //1. Object.keys(): Returns an array of keys of an object.
+
+
+            const keys = Object.keys(person3);
+            document.write("Keys: " + keys + "<br>"); // Output: Keys: firstName,lastName,fullName
+
+            //2. Object.values(): Returns an array of values of an object.
+            const values = Object.values(person3);  
+            document.write("Values: " + values + "<br>"); // Output: Values: John,Doe,function() { ... }
+
+            //3. Object.entries(): Returns an array of key-value pairs of an object. Returns an array of [key, value] pairs.
+            const entries = Object.entries(person3);
+            document.write("Entries: " + entries + "<br>"); // Output: Entries: firstName,John,lastName,Doe,fullName,function() { ... }
+
+            //freeze(): Freezes an object, preventing new properties from being added and existing properties from being removed or modified.
+            Object.freeze(person3);
+            person3.firstName = "Jane"; // This will not change the firstName property
+            document.write("First Name after freeze: " + person3.firstName + "<br>"); // Output: First Name after freeze: John  
+
+            //seal(): Seals an object, preventing new properties from being added but allowing existing properties to be modified.
+            const person4 = {
+                name: "Charlie",
+                age: 28
+            };
+            Object.seal(person4);
+            person4.age = 29; // This will change the age property
+            document.write("Age after seal: " + person4.age + "<br>"); // Output: Age after seal: 29
+            delete person4.name; // This will not delete the name property  
+            document.write("Name after seal: " + person4.name + "<br>"); // Output: Name after seal: Charlie
+            
+
+    </script>
+</body>
+
+</html>

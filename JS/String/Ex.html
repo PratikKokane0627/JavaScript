@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        // a****@gmail.com
+        let email = "abc@gmail.com";
+
+        let parts = email.split("@")
+
+        let firstpart = parts[0]; //abc
+        let secondpart = parts[1]; // gmail.com
+
+      
+
+        let mask = firstpart[0]+"*****@"+secondpart;
+        document.write(mask+"<br>");
+
+        //9370396371
+        //93******71
+
+        let no = "9370396371";
+
+        let fisrt = no.slice(0,2);
+        // document.write(fisrt);
+        let second = no.slice(-2);
+        // document.write(second);
+
+        let maskno = fisrt+"********"+second;
+        document.write(maskno);
+    </script>
+</body>
+</html>

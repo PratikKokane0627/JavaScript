@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="conatiner">
+        <div class="box">hey i am box</div><br>
+        <button id="btn">chnage content</button>
+    </div>
+
+    <script>
+        let btnn = document.getElementById("btn");
+
+        btnn.addEventListener("dblclick", () => {
+            document.querySelector(".box").innerHTML = " <b>Goodbye!</b>";
+            document.querySelector(".box").style.color = "red";
+        });
+
+
+    </script>
+</body>
+</html>

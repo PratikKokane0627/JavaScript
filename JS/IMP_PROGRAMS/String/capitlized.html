@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 15. Capitalize first letter of each word
+        let str = "hello world from javascript";
+        let words = str.split(" ");
+        let capitalizedWords = words.map(
+            (item) => item.charAt(0).toUpperCase() + item.slice(1)
+        ).join(" ");
+
+        document.write(`Capitalized String: ${capitalizedWords}` + "<br>");
+
+
+        for (const element of str.split(" ")) {
+            document.write(element.charAt(0).toUpperCase() + element.slice(1) + " ");
+
+        }
+
+console.log(str.split(" ").charAt(0).toUpperCase() + str.split(" ").slice(1));
+
+    </script>
+</body>
+
+</html>

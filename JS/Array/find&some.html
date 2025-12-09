@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /* find() function 
+
+    1. find() function check condition criteria and return only either the array value found
+       otherwise "undefined"
+       
+       - To return the first element that matches a condition.
+
+       syntax:
+
+            array.find(function(element, index, array) {
+                        return condition;
+                });
+       
+
+    2. some() function check condition criteria and return only either true or false.
+              - To check if at least one element matches a condition.
+
+         syntax:
+    
+                array.some(function(element, index, array) {
+                            return condition;
+                 });
+*/
+
+        let numbers = [80, 11, 12, 13, 14, 15];
+
+        //Q1. search number using find() function
+
+        var ans = numbers.find((item, index) => {
+            if (item == 14) {
+                return item;
+            }
+        });
+
+        //OR
+
+        var ans = numbers.find(item => item == 14);
+
+        // console.log(ans);
+        document.write("find() function : " + ans + "<br>");
+
+        //Alternate to find() function
+
+        var ans = numbers.some((item, index) => {
+            if (item == 14) {
+                return item;
+            }
+        });
+
+        //OR
+
+        var ans = numbers.some(item => item == 14);
+
+        // console.log(ans);
+        document.write("some() function : " + ans + "<br>");
+
+
+        // Q1.Find the first number greater than 30.
+
+        let a = [10, 25, 40, 5]
+        let matchedno = a.find(
+            (e) => e > 30
+        )
+        document.write("first number greater than 30 : " + matchedno + "<br>");
+        // Output: 40
+
+        // ✅ Q2.Find the student with roll no = 3.
+
+        const students = [
+            { roll: 1, name: "Asha" },
+            { roll: 2, name: "Karan" },
+            { roll: 3, name: "Sita" }
+        ];
+
+        //         Output:  { roll: 3, name: "Sita" }
+
+        let stud = students.find(
+            (e) => e.roll == 3
+        );
+        document.write("student with roll no = 3 : " + JSON.stringify(stud) + "<br>");
+
+
+
+        // ✅ Q3.Find the first even number.
+
+        let Input = [5, 7, 9, 12, 14]
+        //         Output: 12
+        let even = Input.find(
+            (e) => e % 2 == 0
+        );
+        document.write("first even number : " + even + "<br>");
+
+
+
+        //         ---
+
+        // 🟪 5. some() – Practice Questions
+
+        // ✅ Q1.Check if there is any number greater than 100.
+
+        let b = [20, 55, 150, 30]
+        //         Output: true
+        let greater = b.some(
+            (e) => e > 100
+        );
+
+        document.write("number greater than 100 : " + greater + "<br>");
+
+
+        // ✅ Q2.Check if any student is failed(marks < 35).
+
+        const scores = [45, 62, 30, 85];
+        let check = scores.some(
+            (e) => e < 35
+        );
+        document.write("student is failed(marks < 35) : " + check + "<br>");
+
+        //         Output: true
+
+       
+
+
+    </script>
+</body>
+
+</html>

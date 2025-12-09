@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Events Example</title>
+</head>
+
+<body>
+
+    <h2>Simple JavaScript Events</h2>
+
+    <!-- Button event -->
+    <button id="btn">Click Me</button>
+    <p id="clickResult"></p>
+
+    <!-- Input event -->
+    <input id="textInput" placeholder="Type something..." />
+    <p id="inputResult"></p>
+
+    <!-- Mouse event -->
+    <div id="box" style="width:100px; height:100px; background:skyblue; margin-top:20px;"></div>
+    <p id="mouseResult"></p>
+
+    <script>
+        // CLICK EVENT
+        document.getElementById("btn").addEventListener("click", function () {
+            document.getElementById("clickResult").textContent = "Button was clicked!";
+        });
+
+        // INPUT (typing) EVENT
+        document.getElementById("textInput").addEventListener("input", function () {
+            document.getElementById("inputResult").innerHTML =
+                "You typed: " + this.value;
+        });
+
+        // MOUSEOVER EVENT
+        document.getElementById("box").addEventListener("mouseover", function () {
+            document.getElementById("mouseResult").textContent = "Mouse is over the box!";
+        });
+
+        // MOUSEOUT EVENT
+        document.getElementById("box").addEventListener("mouseout", function () {
+            document.getElementById("mouseResult").textContent = "Mouse left the box!";
+        });
+    </script>
+
+</body>
+
+</html>

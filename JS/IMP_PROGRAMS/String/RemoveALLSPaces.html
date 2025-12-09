@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // 17. Remove spaces from string
+        let str = " Hello World from JavaScript ";
+        // let stringWithoutSpaces = str.split(" ").join("");
+
+        document.write(`String without spaces: ${str.trim().split(" ").join("")}` + "<br>");
+
+        const strr = "Remove all spaces";
+        let result = "";
+
+        for (let char of strr) {
+            if (char !== " ") {
+                result += char;
+            }
+        }
+
+        console.log(result); // "Removeallspaces"
+
+
+        // 18. Find longest word
+      
+        let words = str.trim().split(" ");
+        let longestWord = "";
+
+        for (let word of words) {
+            if (word.length > longestWord.length) {
+                longestWord = word;
+            }
+        }
+        document.write(`Longest word is: ${longestWord}` + "<br>");
+
+       
+    </script>
+</body>
+
+</html>

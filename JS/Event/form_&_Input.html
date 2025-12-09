@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form id="form">
+        <input id="nameField" placeholder="Enter name">
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        // submit
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            console.log("Form submitted!");
+        });
+
+        // change
+        nameField.addEventListener("change", () => {
+            console.log("Input value changed to:", nameField.value);
+        });
+
+        // input
+        nameField.addEventListener("input", () => {
+            console.log("Typing:", nameField.value);
+        });
+
+        // focus
+        nameField.addEventListener("focus", () => {
+            console.log("Input focused");
+        });
+
+        // blur
+        nameField.addEventListener("blur", () => {
+            console.log("Input lost focus");
+        });
+    </script>
+
+</body>
+
+</html>

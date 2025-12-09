@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 26. Sum of array elements
+        let arr = [1, 2, 3, 4, 5];
+        let sum = 0;
+
+        // for loop
+        for (let i = 0; i < arr.length; i++) {
+            sum = sum + arr[i]; // sum +=arr[i]
+        }
+        document.write("Sum of Array Elemnts : " + sum + "<br>")
+
+
+        // for of loop
+
+        let sum2 = 0;
+        for (const element of arr) {
+            sum2 += element;
+        }
+        document.write("Sum of Array Elemnts : " + sum2 + "<br>");
+
+        // reduce method
+
+        let add = arr.reduce((a, b) => a + b, 0)
+        document.write("Sum of Array Elemnts : " + add + "<br>");
+
+
+        // foreach
+        const arr2 = [1, 2, 3, 4, 5];
+
+        let sum5 = 0;
+        arr2.forEach(num => sum5 += num);
+
+        document.write(sum5); // 15
+
+
+
+        
+    </script>
+</body>
+
+</html>

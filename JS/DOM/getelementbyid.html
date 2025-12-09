@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getelementbyid</title>
+</head>
+<body>
+    <input type="text" placeholder="Enter your name" id="fn">
+    <button type="button" onclick="display()">Submit</button>
+
+    <script>
+        function display(){
+        let name = document.getElementById("fn").value;
+        alert("name :"+name);
+        // document.write(name);
+        }
+    </script>
+</body>
+</html>

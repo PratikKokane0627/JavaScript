@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //  What is a Set?
+
+        // A Set is a built-in object that stores unique values of any type, whether primitive or object references.
+
+        // No duplicates are allowed.
+
+        // The order of elements is insertion order.
+
+        // Create a new Set
+        const mySet = new Set();
+
+        // Add values
+        mySet.add(1);
+        mySet.add(5);
+        mySet.add(1);  // Duplicate, will be ignored
+
+        console.log(mySet); // Output: Set { 1, 5 }
+
+        // Check if value exists
+        console.log(mySet.has(1)); // true
+        console.log(mySet.has(3)); // false
+
+        // Delete a value
+        mySet.delete(5);
+        console.log(mySet); // Output: Set { 1 }
+
+        // Get size
+        console.log(mySet.size); // 1
+
+        // Clear all values
+        mySet.clear();
+        console.log(mySet); // Output: Set {}
+
+
+
+        // iterating set
+        const mySett = new Set([1, 2,3, 3]);
+
+        // Using for...of
+        for (let value of mySett) {
+            console.log(value);
+        }
+
+        // Using forEach
+        mySett.forEach(value => console.log(value));
+
+    </script>
+</body>
+
+</html>

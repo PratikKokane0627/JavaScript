@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // how to print array elements.
+
+        const arr = ["A", "B", "C", "D", "E"]
+
+        // 1] 1st way
+        // document.write(arr +"<br>") ;
+
+        // 2] 2nd way using for loop
+        for (let i = 0; i < arr.length; i++) {
+            // document.write(arr[i] );
+        }
+
+        // 3] foreach method , fast way fetching array elements
+
+        arr.forEach((e) => {
+
+            document.write(e +"<br>");
+        })
+
+
+
+
+        // 4] map() :Creates a new array by applying a function to each element.
+
+        let numbers = [1, 2, 3];
+        let doubled = numbers.map(n => n * 2);
+        document.write(doubled +"<br>"); // [2, 4, 6]
+
+    </script>
+</body>
+
+</html>

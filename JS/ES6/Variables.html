@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6</title>
+</head>
+
+<body>
+    <script>
+        // Var
+
+        //Ex-1.
+        var a = 10;
+        var a = 40;
+
+        console.log("var a = " + a);
+        console.log("Re-Declaration of var a = " + a);
+
+        //Ex-2.
+
+        var b = 20;
+        b = 60;
+
+        console.log("var b = " + b);
+        console.log("Re-Assignment of var b = " + b);
+
+        //Ex-3.
+
+        var y = 69;
+        if (y != 0) {
+            var z = 50;
+        }
+
+        console.log("var z outside if block scope = " + z);
+
+        //Ex-4.
+        for (var i = 1; i < 5; i++) {
+            var c = i + 1;
+        }
+
+        console.log("var e outside for loop scope = " + c);
+
+        //Ex-5.
+        var t = 94;
+        function test() {
+            // var t = 94;
+            console.log("var t outside function scope = " + t);
+        }
+
+        test();
+        console.log("var t outside function scope = " + t);
+
+
+        /* Note:
+            1) var keyword will overwrite value in case of Re-Declaration and Re-Assignment
+            2) var is function-scope variable. declarations inside if, else, switch, while, for are 
+               are considered as global in scope. but declaration in function will remain accessible
+               only inside a function
+        */
+
+
+
+
+
+        // Let
+        //Ex-1.
+
+        let a = 10;
+        //let a = 4;
+
+        console.log("let a= " + a);
+        console.log("Re-Declaration of let a = " + a);
+
+
+        //Ex-2.
+        let b = 60;
+        b = 200;
+
+        console.log("let b = " + b);
+        console.log("Re-Assignment of let b = " + b);
+
+
+        //Ex-3.
+
+        let p = 6;
+        if (p != 0) {
+            let c = 404;
+
+        }
+
+        //console.log("outside if block, let c = " + c);
+
+        //Ex-4.
+
+
+        for (let i = 1; i < 2; i++) {
+            let m = i + 1;
+        }
+
+        // console.log("outside for loop, let m = " +  m);
+
+        //Ex-5.
+        function test() {
+            let g = 48;
+            console.log("outside function scope, let g  = " + g);
+        }
+
+        test();
+        console.log("outside function scope, let g  = " + g);
+
+
+
+        /*
+           Note:
+              1) let keyword not supports "Re-Declaration". will throw error
+              2) let keyword will overwrite in case of "Re-Assignment"
+              3) let is block-scope variable. declarations inside if, else, switch, while, for and function 
+                 are remain accessible only inside the block
+        */
+
+
+        //const keyword
+
+        //Example1
+        const person = { firstname: "ajit", lastname: "patel" };
+        // person = {age:32, location:"INDIA"}; error
+
+        console.log(person);
+
+        //Example2
+        const employee = { firstname: "ajit", lastname: "patel" };
+        employee.age = 32;
+        employee.location = "INDIA";
+
+        console.log(employee);
+
+        //Example3
+        const flight = { airport: "Pune", flight: "INDIGO", date: "09-Jul-2024" };
+        Object.freeze(flight);
+
+        flight.ticketCost = "INR 7000";
+        flight.availableSeats = 130;
+
+        console.log(flight);
+
+        /*
+        1. "Re-Declaration" is not allowed
+        2. "Re-Assignment" is not allowed
+        3. const is block-scope variable. declarations inside if, else, switch, while, for and function 
+           are remain accessible only inside the block
+        4. In case of object, it is non-primitive type and thats why its mutable.
+        5. Object.freeze() function is used to make non-primitive type (object) as constant
+        */
+    </script>
+</body>
+
+</html>

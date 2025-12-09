@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // . Loop through object keys & values
+        const person = {
+            name: "John",
+            age: 25,
+            city: "New York"
+        };
+
+        for (const key in person) {
+            // console.log(key+":"+person[key]);
+            document.write(key + ": " + person[key] + "<br>");
+            
+            
+        }
+
+
+        // Object.keys() : returns an array of all keys.
+        console.log(Object.keys(person)); // ['name', 'age', 'city']
+        document.write("Keys: " + Object.keys(person) + "<br>");
+
+        // Object.values() : returns an array of all values.
+        console.log(Object.values(person)); // ['John', 25, 'New York']
+        document.write("Values: " + Object.values(person) + "<br>");
+
+        //Object.entries() : returns an array of key-value pairs.
+        console.log(Object.entries(person)); // [['name', 'John'], ['age', 25
+        // , ['city', 'New York']]
+        document.write("Entries: " + Object.entries(person) + "<br>");
+
+        
+
+    </script>
+</body>
+
+</html>

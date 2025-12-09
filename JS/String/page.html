@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String</title>
+</head>
+
+<body>
+    <script>
+        // string create ways
+
+        // 1. Using String Literals(Most Common) : Simply enclose text in single quotes ' ' or double quotes " ".
+
+        let str1 = "Hello World";
+        let str2 = 'JavaScript';
+        document.write(str1, str2 + "<br>");
+
+
+        // 2. Using String Constructor :Create a string object using new String()(less common, usually avoid).
+
+        let strObj = new String("Hello");
+        document.write(strObj + "<br>"); // [String: 'Hello']
+        document.write(typeof strObj + "<br>"); // object
+
+
+        // 3. Using Template Literals (ES6)
+
+        // Enclose text in backticks `.
+        // Allows multi-line strings and string interpolation.
+
+        let name = "Alice";
+        let greeting = `Hello ${name}, welcome!`;
+        document.write(greeting + "<br>"); // Hello Alice, welcome!
+
+        let multiLine = `This is a multi-line string.`;
+        document.write(multiLine + "<br>");
+
+
+    </script>
+</body>
+
+</html>

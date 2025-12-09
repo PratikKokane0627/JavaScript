@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 27. Find second largest number
+        let arr = [3, 5, 7, 2, 8];
+        let sortarr = arr.sort((a, b) => b - a);
+        document.write("second largest number : " + sortarr[1] + "<br>");
+
+
+
+        // method 2
+        let arr2 = [12, 35, 1, 10, 34, 1];
+        let max = -Infinity;
+        let secondMax = -Infinity;
+        for (let i = 0; i < arr2.length; i++) {
+            if (arr2[i] > max) {
+                secondMax = max;
+                max = arr2[i];
+            } else if (arr2[i] > secondMax && arr2[i] != max) {
+                secondMax = arr2[i];
+            }
+        }
+        document.write("second largest number : " + secondMax + "<br>");
+
+
+
+        // method 3
+        const arr4 = [5, 3, 8, 1, 8, 2];
+
+        const maxx = Math.max(...arr4);               // largest
+        const filtered = arr4.filter(num => num !== maxx); // remove largest
+        const secondLargest = Math.max(...filtered); // second largest
+
+        document.write(secondLargest + "<br>"); // 5
+
+
+
+
+    </script>
+</body>
+
+</html>

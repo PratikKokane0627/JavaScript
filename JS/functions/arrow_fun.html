@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // arrow function
+        // function keyword and name remove
+        let addition = (a, b) => {
+            return a + b;
+        }
+
+        let subtraction = (a, b) => {
+            return a - b;
+        }
+
+        let addn = addition(10, 4);
+        let subt = subtraction(10, 3);
+
+
+        document.write("addition = " + addn + "<br>");
+        document.write("subtraction = " + subt + "<br>");
+
+        // one line arrow function : remove return & {}.
+        let additions = (a, b) => a + b;
+        let addns = addition(10, 4);
+        console.log("addition = " + addns);
+    </script>
+</body>
+
+</html>

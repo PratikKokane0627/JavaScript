@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // CRUD operations on object (create,read,update,delete)
+        let person = {
+            name: "John",
+            age: 25,
+            city: "New York"
+        };
+
+        // 1. CREATE / ADD new property
+
+        // dot notation
+        person.salary=80000;
+
+        // bracket notation
+        person["Gender"]="Male";
+        document.write("Add Properties: "+ JSON.stringify(person) +"<br>");
+
+
+        // 2. READ / Access property
+        // dot
+        document.write("access Properties: "+ JSON.stringify(person.name) +"<br>");
+
+        // bracket
+          document.write("access Properties: "+ JSON.stringify(person["age"]) +"<br>");
+
+
+        // 3. UPDATE / Modify property
+        person.age=22;
+        person["city"]="Pune";
+        document.write("update peoperty : "+ JSON.stringify(person)  +"<br>");
+
+
+        // 4. DELETE / Remove property
+
+        delete person.age;
+        delete person["city"];
+         document.write("delete peoperty : "+ JSON.stringify(person)  +"<br>");
+
+
+        //CHECK if a property exists
+
+        document.write("name" in person);// true
+      
+
+        
+
+
+    </script>
+</body>
+
+</html>

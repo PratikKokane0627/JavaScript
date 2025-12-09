@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // how to find even or odd number
+
+        let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        let even = [];
+
+        // method 1
+        let odd = [];
+
+        for (let i = 0; i < arr.length; i++) {
+            if (arr[i] % 2 === 0) {
+                even.push(arr[i]); // ✅ use arr[i]
+            } else {
+                odd.push(arr[i]);  // ✅ use arr[i]
+            }
+        }
+
+        document.write("Even numbers: " + even + "<br>");
+        document.write("Odd numbers: " + odd + "<br>");
+
+        // method 2
+        // let arr = [1,2,3,4,5,6,7,8,9,10];
+
+
+        let evenn = arr.filter(num => num % 2 === 0);
+        let oddd = arr.filter(num => num % 2 !== 0);
+         document.write("Even numbers: " + evenn + "<br>");
+        document.write("Odd numbers: " + oddd + "<br>");
+
+    </script>
+</body>
+
+</html>

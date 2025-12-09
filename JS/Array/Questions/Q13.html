@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // how to merge two arrays and sort them
+        let arr1 =[10,34,50,40];
+        let arr2 = [20,12,65,70];
+
+        let final= arr1.concat(arr2);
+        document.write("merge array: " + final +"<br>");
+        document.write("sort array: " + final.sort(
+            (a,b)=> a-b
+        ) +"<br>");
+    </script>
+</body>
+</html>

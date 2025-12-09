@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // A palindrome is a number, word, phrase, or sequence that reads the same backward as forward.
+
+        // Examples in Numbers:
+
+        // 121 → reverse is 121 ✅ palindrome
+
+        // 1221 → reverse is 1221 ✅ palindrome
+
+        // 123 → reverse is 321 ❌ not palindrome
+
+        // Examples in Words:
+
+        // "madam" → reverse is "madam" ✅ palindrome
+
+        // "level" → reverse is "level" ✅ palindrome
+
+        // "hello" → reverse is "olleh" ❌ not palindrome
+
+
+
+
+        //wap to check number is palindrom or not ?
+
+        let no = 121;
+        let rev = 0;
+        let temp = no;
+
+        while (no > 0) {
+            rem = no % 10;
+            rev = rev * 10 + rem;
+            no = Math.floor(no / 10)
+        }
+
+        if (temp == rev) {
+            document.write(`${rev} is palindrom`)
+        }
+        else {
+            document.write(`${rev} is not palindrom`)
+        }
+
+
+
+        let str = "madam";
+        let reverses = str.split("").reverse().join(""); // reverse the string
+
+        if (str === reverses) {
+            document.write(`${str} is palindrome`);
+        } else {
+            document.write(`${str} is not palindrome`);
+        }
+            // str.split("") → converts "madam" into ["m","a","d","a","m"]
+
+            // .reverse() → reverses array → ["m","a","d","a","m"]
+
+            // .join("") → joins array → "madam"
+
+            // Compare original and reversed strings.
+    </script>
+
+</body>
+
+</html>

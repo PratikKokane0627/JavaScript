@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Object Model</title>
+</head>
+<body>
+
+    <pre>
+        What is BOM?
+
+            BOM represents everything provided by the browser (outside the webpage).
+
+            It allows JavaScript to interact with the browser (windows, screen, history, navigator, location, etc.).
+
+            The main object is window, and everything in BOM is part of it.
+
+            The default object of browser is window.
+
+            methods of window object:
+                     1] alert()
+                     2] prompt()
+                     3]confirm()
+                     4]open()
+                     5]Timeout()
+                     6]close()
+    </pre>
+    <button type="button" onclick="myfun()">Click Me</button>
+    <script>
+        function myfun(){
+            alert("Hi.");
+            window.alert("Hello ..");
+        }
+
+    </script>
+</body>
+</html>

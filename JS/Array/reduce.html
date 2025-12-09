@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /* reduce() function : reduce() takes all array values and reduces them to a single value (sum, total, object, etc.).
+    1. reduce() function is used to reduce the array collection to single value.
+    2. reduce() function can be used only on linear array collection
+    3. reduce() function process each array element based on the logic provided in the callback function.
+    4. reduce() function returns single value (number/string/object) based on the logic provided in the callback function.
+*/
+        /*
+        To combine all array values into a single value.
+         Syntax
+                array.reduce(function(accumulator, currentValue, index, array) {
+                            return updatedAccumulator;
+                    }, initialValue);
+         
+        accumulator → accumulates the callback's return values; it is the accumulated value previously returned in the last invocation of the callback—or initialValue, if supplied (see below).
+
+        currentValue → the current element being processed in the array.
+
+        index → the index of the current element being processed in the array.
+
+        array → the array reduce() was called upon.
+
+        initialValue → a value to use as the first argument to the first call of the callback.
+        If no initialValue is supplied, the first element in the array will be used and skipped.
+        Calling reduce() on an empty array without an initialValue will throw a TypeError.
+        */
+
+        const numbers = [10, 20, 30, 40];
+
+        // Example: Sum all numbers in the array
+        const sum = numbers.reduce((accumulator, currentValue) => {
+            return accumulator + currentValue;
+        }, 0);
+
+        document.write("Sum of all numbers: " + sum + "<br>");
+
+        // Example: Find the maximum number in the array
+        const max = numbers.reduce((accumulator, currentValue) => {
+            return (currentValue > accumulator) ? currentValue : accumulator;
+        }, numbers[0]);
+
+        document.write("Maximum number: " + max + "<br>");
+
+
+        // Q1. Find the sum of numbers. Input: [10, 20, 30] Output: 60
+        let arr = [10, 20, 30];
+        let total = arr.reduce(
+            (acc, cur) => {
+                return acc + cur;
+            },
+            0);
+
+        document.write("total: " + total + "<br>");
+
+        // Q2. Find the maximum number
+
+        const number = [10, 5, 50, 20];
+        let maxno = Math.max(...number);
+        document.write("max number: " + maxno + "<br>");
+
+
+
+    </script>
+</body>
+
+</html>

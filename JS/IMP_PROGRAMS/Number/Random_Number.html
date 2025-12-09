@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let num = Math.floor(Math.random() * 100) + 1;
+        document.write("Random number:", num + "<br>");
+
+
+        const rand = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
+
+        document.write(rand(1, 100));
+
+    </script>
+</body>
+
+</html>

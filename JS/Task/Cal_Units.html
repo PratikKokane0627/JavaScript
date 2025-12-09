@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate Units</title>
+    <style>
+        .a {
+            display: flex;
+            justify-content: center;
+            margin-top: 200px;
+           
+
+            
+        }
+        .b{
+          border: 1px solid black;
+          padding: 5px;
+          width: 300px;
+        }
+        .c{
+            text-align: center;
+            color: blue ;
+            background-color:cyan ;
+            margin-top: -20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="a">
+        <div class="b"> 
+        <div class="c">
+            <h2>Unit Cost calculate</h2>
+        </div>
+
+        <form action="" name="myform">
+            <input type="number" placeholder="no. of units" name="no1" ><br><br>
+            <input type="number" placeholder="Per unit charges" name="no2"><br><br>
+
+            <button type="button" onclick="calculate()">submit</button>
+        </form>
+        </div>
+
+    </div>
+
+
+
+    <script>
+        function calculate() {
+            var num1 = Number(document.myform.no1.value);
+            var num2 = Number(document.myform.no2.value);
+
+            var total = num1 * num2;
+
+            document.write("Number of Unit:", num1 + "<br>");
+            document.write("Per Unit Charges:" + num2 + "<br>");
+            document.write("Total amount:" + total);
+        }
+    </script>
+</body>
+
+</html>

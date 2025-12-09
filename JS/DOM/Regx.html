@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regx</title>
+</head>
+<body>
+    <pre>
+        🔹 Basic Regex Questions
+
+                    What is Regex?
+                    → Regex (Regular Expression) is a sequence of characters that defines a search pattern, mainly used for string matching, validation, and text replacement.
+
+                    Difference between *, +, and ? quantifiers?
+
+                    * → 0 or more occurrences
+
+                    + → 1 or more occurrences
+
+                    ? → 0 or 1 occurrence
+
+                    What is the difference between . and \w in regex?
+
+                    . → matches any single character except newline
+
+                    \w → matches alphanumeric characters (a–z, A–Z, 0–9, and underscore)
+
+                    What does ^ and $ mean in regex?
+
+                    ^ → matches the start of a string
+
+                    $ → matches the end of a string
+
+                    What is the difference between [] and () in regex?
+
+                    [] → character class (matches any one character inside brackets)
+
+                    () → capturing group (groups multiple characters together)
+
+                    🔹 Intermediate Regex Questions
+
+                    Write a regex for validating an email address.
+                    Example:
+
+                    ^[\w.-]+@[a-zA-Z\d.-]+\.[a-zA-Z]{2,}$
+
+
+                    Regex for matching a 10-digit phone number?
+
+                    ^[0-9]{10}$
+
+
+                    What’s the difference between greedy and lazy quantifiers?
+
+                    Greedy (.*) → matches as much as possible.
+
+                    Lazy (.*?) → matches as little as possible.
+
+                    Example:
+
+                    String: "abc123xyz"
+
+                    Regex: a.*z → matches abc123xyz (greedy)
+
+                    Regex: a.*?z → matches abc123z (lazy, stops early if possible)
+
+                    Regex for password validation (min 8 chars, at least 1 letter, 1 number, 1 special char)?
+
+                    ^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$
+
+
+                    Regex to match only years 2022–2025?
+
+                    ^(2022|2023|2024|2025)$
+
+                    🔹 Advanced Regex Questions
+
+                    What is the difference between positive and negative lookahead?
+
+            Positive lookahead (?=...) → ensures a pattern must follow.
+
+            Negative lookahead (?!...) → ensures a pattern must not follow.
+
+            Example:
+
+            \d(?=px) → matches a digit only if it is followed by px.
+
+            \d(?!px) → matches a digit only if it is not followed by px.
+
+            What is a lookbehind in regex?
+
+            Lookbehind checks what comes before a match.
+            Example:
+
+            (?<=\$)\d+ → matches numbers only if preceded by $ (like $100).
+
+            What’s the difference between capturing group () and non-capturing group (?: )?
+
+            () → stores matched part in memory for backreferences.
+
+            (?: ) → groups pattern but does not store it.
+
+            How do you replace multiple spaces with a single space using regex?
+
+            Find: \s+
+
+            Replace: " "
+
+
+               1️⃣ First Name (only letters, 3–15 chars)
+                ^[A-Za-z]{3,15}$
+
+                2️⃣ Last Name (only letters, 3–15 chars)
+                ^[A-Za-z]{3,15}$
+
+                3️⃣ Username (letters, numbers, underscore, 5–12 chars)
+                ^[A-Za-z0-9_]{5,12}$
+
+                4️⃣ Password (min 6 chars, letters + numbers allowed)
+
+                (Simple one, not too strict)
+
+                ^[A-Za-z0-9]{6,12}$
+
+
+                👉 If you want strong password (letter + number + special char), then:
+
+                ^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&]).{8,12}$
+
+                5️⃣ Email (basic validation)
+                ^[\w.-]+@[a-zA-Z\d.-]+\.[a-zA-Z]{2,}$
+
+                6️⃣ Contact Number (10 digits only)
+                ^[0-9]{10}$
+
+    </pre>
+    <input type="text" placeholder="Enter your name" id="fn">
+    <button type="button" onclick="display()">Submit</button>
+
+    <script>
+        function display(){
+        let name = document.getElementById("fn").value;
+        let namex= /^[a-zA-Z]{2,10}$/;  //  syntax /^[]+$/   contact: /^[0-9]{10}$/  password: /^[a-zA-Z0-9]{8,12}$/
+            // name:/^[a-zA-Z]{2,10}$/
+                         //  min,max
+                         
+        //test() method is used to check the / validate the input
+        if(namex.test(name)){
+            alert("correct")
+        }else{
+            alert("incorrect");
+        }
+        }
+    </script>
+</body>
+</html>

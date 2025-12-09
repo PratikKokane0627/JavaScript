@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="dragItem" draggable="true" style="width:80px;height:80px;background:red;"></div>
+    <div id="dropZone" style="width:150px;height:150px;background:lightgray;margin-top:20px;"></div>
+
+    <script>
+        // dragstart
+        dragItem.addEventListener("dragstart", () => {
+            console.log("Drag started");
+        });
+
+        // drag
+        dragItem.addEventListener("drag", () => {
+            console.log("Dragging...");
+        });
+
+        // dragend
+        dragItem.addEventListener("dragend", () => {
+            console.log("Drag ended");
+        });
+
+        // dragover
+        dropZone.addEventListener("dragover", (e) => {
+            e.preventDefault(); // required to allow drop
+            console.log("Dragging over drop zone");
+        });
+
+        // drop
+        dropZone.addEventListener("drop", () => {
+            console.log("Item dropped into zone");
+        });
+    </script>
+
+</body>
+
+</html>

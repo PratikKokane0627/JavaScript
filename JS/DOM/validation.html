@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regx</title>
+</head>
+<body>
+    <!--  input event : onkeyup, onkeydown, onkeypress -->
+    <input type="text" placeholder="Enter your name" id="fn" onkeyup="display()">
+     <span id="error" style="color: red;"></span><br>
+
+     <input type="password" placeholder="enter password" id="pass" onkeyup="display()">
+     <span id="error_pass" style="color: red;"></span>
+    
+    
+
+    <script>
+        function display(){
+        let name = document.getElementById("fn").value;
+        let namex= /^[a-zA-Z]{2,10}$/;  
+
+        let passw= document.getElementById("pass").value;
+        let passregx= /^[0-9]{8,12}$/
+                         
+        //test() method is used to check the / validate the input
+        if(namex.test(name) && passregx.test(passw)){
+            document.getElementById("error_pass").innerText="";
+        }else{
+             document.getElementById("error_pass").innerText="Incorrect";
+        }
+        }
+    </script>
+</body>
+</html>

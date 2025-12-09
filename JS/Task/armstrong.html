@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // wap to check armstrong or not ?
+
+        let num = 157;
+        let rev = 0;
+        let temp = num;
+
+        while (num > 0) {
+            rem = num % 10;
+            rev = rev + rem * rem * rem;
+            num = Math.floor(num / 10);
+        }
+
+        if (temp == rev) {
+            document.write(`${temp} is armstrong`);
+        } else {
+            document.write(`${temp} is not armstrong`);
+        }
+
+        // An Armstrong number(also called a narcissistic number) is a number that is equal to the sum of its digits raised to the power of the number of digits.
+        // ex. 153 = 1*1*1 + 5*5*5 + 3*3*3 = 153
+   </script>
+</body>
+
+</html>

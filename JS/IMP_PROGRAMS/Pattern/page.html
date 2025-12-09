@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //     Star pyramid
+        let rows = 5;
+
+        for (let i = 1; i <= rows; i++) {
+            // print spaces
+            for (let j = 1; j <= rows - i; j++) {
+                document.write("&nbsp;&nbsp;"); // HTML space
+            }
+
+            // print stars
+            for (let k = 1; k <= 2 * i - 1; k++) {
+                document.write("*");
+            }
+
+            document.write("<br>"); // move to next line
+        }
+    </script>
+</body>
+
+</html>

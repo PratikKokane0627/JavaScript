@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Program</title>
+</head>
+
+<body>
+    <script>
+        //  11. Reverse a string
+
+        let str = " Hello";
+
+        // with method
+        let Reversestr = str.split("").reverse().join("");
+        document.write("Reversed String with method: " + Reversestr + "<br>");
+
+
+        // without method
+
+        let s = "Pratik";
+        let R ="";
+
+        for (const char of s) {
+            R = char + R;
+        }
+        document.write("Reversed String without method: " + R + "<br>");
+
+        let strr = "Welcome";
+        let reversedStr = "";
+
+        for(let i=strr.length - 1; i>=0; i--){
+            reversedStr = reversedStr + strr[i];
+        }
+        document.write("Reversed String without method: " + reversedStr + "<br>");
+
+
+       
+
+    </script>
+</body>
+
+</html>

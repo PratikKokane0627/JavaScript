@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         // 20. Check anagram strings
+         let str1 = "listen";
+            let str2 = "silent";
+            let normalize = function(str) {
+                return str.toLowerCase().split("").sort().join("");
+            }
+            document.write(
+                normalize(str1) === normalize(str2) ? 
+                `${str1} and ${str2} are anagrams.` : 
+                `${str1} and ${str2} are not anagrams.` + "<br>"
+            );
+            
+    </script>
+</body>
+</html>

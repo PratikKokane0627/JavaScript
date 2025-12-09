@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //  21. Find max in array
+
+        let arr = [3, 5, 7, 2, 8];
+        let max = Math.max(...arr);
+        document.write('max number is : ' + max + "<br>");
+
+
+        const arr2 = [3, 7, 2, 9, 5];
+
+        let maxno = arr2[0];
+        for (let i = 1; i < arr2.length; i++) {
+            if (arr2[i] > maxno) {
+                maxno = arr2[i];
+            }
+        }
+
+        document.write('max number is : ' + maxno + "<br>");
+
+        document.write(
+            arr.sort(
+                (a,b)=> b-a
+            ).slice(0,1)+"<br>"
+        )
+
+
+
+
+        // 22. Find min in array
+        let min = Math.min(...arr);
+        document.write('min number is : ' + min + "<br>");
+
+        const arr3 = [3, 7, 2, 9, 5];
+        let minno = arr3[0];
+        for(let i=1; i< arr3.length; i++){
+            if(arr3[i] < minno){
+                minno=arr3[i];
+            }
+        }
+        document.write('min number is : ' + minno + "<br>");
+
+
+        
+
+    </script>
+</body>
+
+</html>

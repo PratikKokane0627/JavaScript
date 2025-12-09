@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regx</title>
+</head>
+
+<body>
+   
+
+
+    <input type="password" placeholder="enter password" id="pass" > <br><br>
+    
+
+    <input type="password" placeholder="confirm password" id="conpass" onkeyup="display()">
+    <span id="error1" style="color: red;"></span>
+    <span id="error2" style="color: green;"></span>
+
+
+
+    <script>
+        function display() {
+
+            let passw = document.getElementById("pass").value;
+            let passregx = /^[0-9]{8,12}$/
+
+            let conpass = document.getElementById("conpass").value;
+           
+
+
+            if (passw == conpass) {
+                document.getElementById("error2").innerText = "Correct";
+                document.getElementById("error1").innerText = "";
+            } else if (passw !== conpass) {
+                document.getElementById("error1").innerText = "password do not match";
+                 document.getElementById("error2").innerText = "";
+                
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // diffrent ways to create function
+
+        // 1 ] normal function or Named function
+
+        function show() {
+            document.write("Normal function.." + "<br>");
+        }
+
+        show();
+
+        // 2] Anonymous Function : A function that does not have a name. It is usually assigned to a variable or used as a callback.
+        const test = function () {
+            return "Hi there!";
+        };
+        document.write(test() + "<br>"); // Hi there!
+
+
+
+        //   3 ] Expression function : Assigning a function to a variable.  function name remove
+
+        const greet = function () {
+            document.write("Hello from function expression!" + "<br>");
+        };
+        greet();
+
+        let addition = function (a, b) {
+            return a + b;
+        }
+        let addn = addition(10, 4);
+        document.write("addition = " + addn + "<br>");
+
+        // 4 ]Arrow Function (ES6):Shorter syntax, especially useful for callbacks. . function keyword remove
+
+        const display = () => {
+            document.write("Hello from arrow function!" + "<br>");
+        };
+        display();
+
+        //const display = () => document.write("Hello from arrow function!<br>");
+
+        const add = (a, b) => a + b;
+        document.write(add(5, 3)+"<br>"); // 8
+
+
+        // 5 ] Immediately Invoked Function Expression (IIFE) :Runs immediately after it’s defined.
+
+        (function () {
+            document.write("IIFE executed!");
+        })();
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //find factorial of given number
+
+        let no = Number(prompt("Enter number :"));
+        let fact =1;
+
+        if(no < 0){
+            document.write(`Factorial of ${no} is not possible`);
+        }else{
+            for(let i=1; i <= no; i++){
+                fact=fact*i;
+            }
+             document.write(`Factorial of ${no} is ${fact}`);
+        }
+        
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>array methdos</title>
+</head>
+
+<body>
+    <pre>
+        What is an Array in JavaScript?
+
+          -  An array is a special variable in JavaScript that can store multiple values in a single variable.
+
+          -  Each value is stored at an index (starting from 0).
+
+         -   Arrays can hold numbers, strings, objects, functions, or even other arrays.
+
+         JavaScript Array Methods – Quick Reference
+                1. Adding / Removing Elements
+                Method	Description
+                push()	Adds element(s) to the end of the array
+                pop()	Removes the last element
+                unshift()	Adds element(s) to the start of the array
+                shift()	Removes the first element
+                splice()	Add/remove elements at a specific index
+                slice()	Returns a copy of part of the array (non-destructive)
+
+                2. Searching & Checking
+                Method	Description
+                includes()	Checks if an element exists (true/false)
+                indexOf()	Returns first index of an element
+                lastIndexOf()	Returns last index of an element
+                find()	Returns first element matching a condition
+                findIndex()	Returns index of first matching element
+
+                3. Iteration Methods
+                Method	Description
+                forEach()	Executes a function for each element (no return)
+                map()	Creates a new array by transforming elements
+                filter()	Creates a new array with elements that pass a condition
+                reduce()	Reduces array to a single value
+                some()	Returns true if any element passes a test
+                every()	Returns true if all elements pass a test
+                flatMap()	Maps and flattens the result one level
+
+                4. Combining & Converting
+                Method	Description
+                concat()	Merges two or more arrays
+                join()	Converts array to a string with a separator
+                toString()	Converts array to a comma-separated string
+                Array.from()	Creates array from iterable or array-like object
+                Array.of()	Creates array from arguments
+
+                5. Sorting & Reversing
+                Method	Description
+                sort()	Sorts array (alphabetically by default)
+                reverse()	Reverses the array order
+                flat()	Flattens nested arrays
+                
+                6. Utility / Other Methods
+                Method	Description
+                fill()	Fills array with a value
+                copyWithin()	Copies part of the array within the same array
+                keys()	Returns an iterator of array indices
+                values()	Returns an iterator of array values
+                entries()	Returns an iterator of [index, value] pairs
+    </pre><br><br>
+    <script>
+
+        // i ] Adding / Removing Elements :
+
+        let arr = ["Apple", "Banana", "Mango"]
+        // arr[1]="Kiwi"; changing element
+
+        document.write("Original array :", arr + "<br>")
+        document.write("length of array :", arr.length + "<br>")
+
+        // 1] push() → Adds element(s) to the end of an array.
+        document.write("Push() :" + arr.push("Orange") + "<br>"); // ["Apple","Banana","Mango","Orange"]
+        // document.write(arr+"<br>")
+
+        // 2] pop() → Removes the last element.
+        document.write("pop() :" + arr.pop() + "<br>"); // // ["Apple","Banana","Mango"]
+        //  document.write(arr+"<br>")
+
+        // 3] unshift() → Adds element(s) to the beginning. 
+        document.write("unshift() :" + arr.unshift("Kiwi") + "<br>"); // Kiwi,Apple,Banana,Mango
+        //  document.write(arr+"<br>")
+
+        // 4] shift() → Removes the first element.
+        document.write("shift() :" + arr.shift() + "<br>"); // // ["Apple","Banana","Mango"]
+
+        // delete()-> delete specific element
+        // delete arr[1];
+
+
+
+        // ii] Searching & Checking :
+
+        // 5] includes() → Checks if an element exists. if exits then return true otherwise false
+        document.write("includes() : " + arr.includes("Banana") + "<br>"); //  true
+
+        // 6] indexOf() → method searches an array for an element value and returns its position.
+        document.write("indexof() : " + arr.indexOf("Mango") + "<br>"); //  2
+
+
+
+        // iii] Extracting & Slicing :
+
+        // 7] slice(start, end) → The slice() method returns a new array containing a portion of the original array, based on the start and end index provided as arguments
+        document.write("slice() : " + arr.slice(1, 3) + "<br>"); // Banana,Mango
+
+        // 8] splice(start, deleteCount, newItems) → Add/Remove items.
+        document.write("splice() : " + arr.splice(1, 1, "Peach") + "<br>");  // removes 1 item at index 1 and adds "Peach" . Apple,Peach,Mango
+        // document.write(arr);
+
+
+
+        // iv] Combining & Joining :
+
+        // 9] concat() → Joins two arrays.
+        let arr1 = [1, 2];
+        let arr2 = [3, 4];
+        document.write("concat() :" + arr1.concat(arr2) +"<br>"); // // [1,2,3,4]
+
+        // 10] join(separator) → Converts array into string.
+         document.write("join() : " + arr.join( "-") + "<br>");  // Apple-Peach-Mango
+
+        // 11] toString() → Converts array to string (default comma separated).
+         document.write("toString() : " + arr.toString( ) + "<br>"); // Apple,Peach,Mango
+
+        
+         
+        // v] Sorting & Reversing :
+        
+        // 12] sort() → Sorts array (alphabetically by default).
+        document.write("sort() : " + arr.sort( ) + "<br>"); // Apple,Mango,Peach
+
+        // 13] reverse() → Reverses the array order.
+        document.write("reverse() : " + arr.reverse( ) + "<br>"); // Peach,Mango,Apple
+
+        // Numeric sort :
+
+        // compare function:
+            // The purpose of the compare function is to define an alternative sort order.
+
+            // The compare function should return a negative, zero, or positive value, depending on the arguments:
+
+            // function(a, b){return a - b}
+            // When the sort() function compares two values, it sends the values to the compare function, and sorts the values according to the returned (negative, zero, positive) value.
+
+            // If the result is negative, a is sorted before b.
+
+            // If the result is positive, b is sorted before a.
+
+            // If the result is 0, no changes are done with the sort order of the two values.
+
+
+            let num = [20,10,40,90,50,80];
+            document.write("Orignal array :"+ num+"<br>")
+            // (a,b)=>a-b
+            num.sort(
+                function(a,b){
+                    return a -b;
+                }
+            )
+            document.write("ascending order :"+num+"<br>");
+
+            let num2 = [10,50,30,55,40,80];
+            document.write("Orignal array :"+ num2+"<br>")
+            num2.sort(
+                (a,b)=>b -a
+            )
+            document.write("descending order :"+num2+"<br>");
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+
+</body>
+
+</html>
